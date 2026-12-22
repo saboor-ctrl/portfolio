@@ -2,7 +2,7 @@
 
 My personal portfolio showcasing my projects, experience, and education.
 
-**Live Website:** [saboor-ctrl.github.io](https://saboor-ctrl.github.io)
+**Live Website:** [saboor-ctrl.github.io](https://saboor-ctrl.github.io/portfolio/)
 
 > Liquid state of mind. Always becoming.
 
