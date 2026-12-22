@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Saboor Fatima</title>
+    <meta
+      name="description"
+      content="Saboor Fatima, computer security student at York University in Toronto. Four projects, led by HealthLink."
+    />
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Saboor Fatima | Portfolio" />
+    <meta
+      property="og:description"
+      content="Computer security student at Lassonde School of Engineering, York University."
+    />
+    <meta property="og:url" content="https://saboor-ctrl.github.io/" />
+    <meta property="og:image" content="https://saboor-ctrl.github.io/assets/cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Jost:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Landing page: js/water.js draws the name under water; the h1 is the fallback -->
+    <header id="top">
+      <canvas id="water" aria-hidden="true"></canvas>
+      <h1><span>Saboor</span> <span>Fatima</span></h1>
+      <p class="motto">Liquid state of mind.<br />Always becoming.</p>
+    </header>
+    <main class="in">
+      <!-- About -->
+      <section id="about">
+        <h2>About me</h2>
+        <div class="about">
+          <p>
+            Hi! I’m Saboor, a computer security student at Lassonde School of Engineering, York University. I like
+            building web apps, automating the boring parts, and training models.
+          </p>
+        </div>
+        <div class="links">
+          <a href="mailto:saboorfatima3007@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/saboor-fatima-36887925a/">LinkedIn</a>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <h2>Projects</h2>
+        <div id="healthlink" class="card">
+          <h3 class="name">HealthLink</h3>
+          <div class="hl">
+            <div>
+              <p class="lead">
+                A prompt-based web app that connects people with chronic or mental health conditions to share
+                experiences and support each other.
+              </p>
+              <p>
+                It has login and signup, user profiles and a database behind it, built with React, Next.js, MongoDB and
+                Stack Auth.
+              </p>
+              <p>
+                Private repository,
+                <a href="mailto:saboorfatima3007@gmail.com?subject=HealthLink">available on request</a>.
+              </p>
+            </div>
+
+            <!-- Drawn by js/stack.js -->
+            <svg
+              id="stack"
+              viewBox="0 0 400 590"
+              role="img"
+              aria-label="HealthLink tech stack, top to bottom: React and Next.js, TypeScript and JavaScript, Node.js and Stack Auth, MongoDB."
+            ></svg>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Event Ticket System</h3>
+          <p class="d">WordPress plugin</p>
+          <p>
+            A ticket booking plugin for the Toronto Horror Film Festival. It registers people for screenings, emails
+            confirmations, logs bookings to Google Sheets and has an admin dashboard for seats.
+          </p>
+          <p class="tech">Note: Source code is part of a private organizational repository.</p>
+        </div>
+        <div class="card">
+          <h3>Machine Learning Trauma Project</h3>
+          <p class="d award">
+            Won Best Consideration of Model Equity at T-CAIREM’s Healthcare of the Future event, Mar 2026
+          </p>
+          <p>
+            Models (XGBoost, neural networks, random forest) that predict Massive Hemorrhage Protocol activation in
+            trauma patients, to help clinicians make timely decisions.
+          </p>
+        </div>
+        <div class="card">
+          <h3>EllisDon Automated Ticketing System</h3>
+          <p class="d">Process automation project</p>
+          <p>
+            A Power Automate and SharePoint workflow that captures hospital maintenance requests, tracks them and sends
+            notifications.
+          </p>
+        </div>
+      </section>
+
+      <!-- Experience: work and leadership -->
+      <section id="experience">
+        <h2>Experience</h2>
+        <p class="sub">Work and leadership.</p>
+        <p class="lab">Current</p>
+        <div class="job">
+          <div>
+            <h3>Community Engagement Executive</h3>
+            <span>ElleHacks</span>
+          </div>
+          <p>
+            I bring people together. I plan and promote networking sessions, workshops and community activities, and
+            build relationships with sponsors and partners through events, tabling and outreach.
+          </p>
+        </div>
+        <div class="job">
+          <div>
+            <h3>Program Lead</h3>
+            <span>ABEEL Foundation</span>
+          </div>
+          <p>
+            I keep annual national events with 150+ participants running smoothly, from digital registration and
+            competition workflows to logistics and outreach. I also design how volunteers are onboarded, then train and
+            guide the team through the event itself.
+          </p>
+        </div>
+        <p class="lab">Past</p>
+        <div class="job">
+          <div>
+            <h3>Tech Coach</h3>
+            <span>Let’s Get Together</span>
+          </div>
+          <p>
+            I designed and launched the organization’s official website, giving it an online home that’s clear,
+            accessible and easy to get around. I also built its Ambassador Program from the ground up: the workflows,
+            the engagement tracking and the outreach to potential partners.
+          </p>
+        </div>
+        <div class="job">
+          <div>
+            <h3>Full-Stack Web Developer</h3>
+            <span>Toronto Horror Film Festival</span>
+          </div>
+          <p>
+            I built the festival’s ticket booking system in WordPress, from the booking flow and confirmations to the
+            admin tools behind it. Connecting it to the Google Sheets API made registrations easier to track and cut
+            down on manual work.
+          </p>
+        </div>
+        <div class="job">
+          <div>
+            <h3>Growth Strategy Project Lead</h3>
+            <span>Roots Funding</span>
+          </div>
+          <p>
+            I led a cross-functional team to a data-driven growth strategy. We did the research, pulled out the insights
+            that mattered, defined the KPIs and found where processes and engagement could improve.
+          </p>
+        </div>
+        <div class="job">
+          <div>
+            <h3>Project Coordinator</h3>
+            <span>Let’s Get Together</span>
+          </div>
+          <p>
+            I planned digital literacy programs from the ground up and helped deliver them, facilitating workshops and
+            coordinating schedules and communications. I also managed social media, with messaging aimed at reaching
+            more people.
+          </p>
+        </div>
+        <div class="job">
+          <div>
+            <h3>Reporting Analyst Co-op</h3>
+            <span>EllisDon</span>
+          </div>
+          <p>
+            I brought data from 8 hospital sites together in Excel with Pivot Tables and Power Query, which made
+            reporting more accurate. Then I turned it into performance reports that helped people spot trends and make
+            decisions.
+          </p>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education">
+        <h2>Education</h2>
+        <p class="sub">And certifications.</p>
+        <div class="item">
+          <h3>York University</h3>
+          <span>Sept 2025 – Apr 2029</span>
+          <p>
+            BSc Specialized Honours in Computer Security, Lassonde School of Engineering. Merit Award Bursary recipient.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Google Cybersecurity Specialization</h3>
+          <span>Aug 2025. Credential ID K55Y6D11B142</span>
+        </div>
+        <div class="item">
+          <h3>T-CAIREM March Break Bootcamp</h3>
+          <span>Mar 2026. Best Consideration of Model Equity</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact -->
+    <footer id="contact" class="in">
+      <section style="padding-bottom: 0">
+        <h2>Say hi</h2>
+        <a class="mail" href="mailto:saboorfatima3007@gmail.com">saboorfatima3007@gmail.com</a>
+        <div class="coon">
+          <p id="line">The raccoon is shy. I’m not.</p>
+          <button id="coon" aria-label="Poke the raccoon">
+            <svg viewBox="0 0 130 104" aria-hidden="true">
+              <path d="M14 40l6-34 28 16zM116 40l-6-34-28 16z" fill="#0b1a4a" />
+              <ellipse cx="65" cy="58" rx="56" ry="44" fill="#eaf3ff" />
+              <path d="M9 56q20-24 56-10 36-14 56 10-10 30-34 22-15-5-22-16-7 11-22 16-24 8-34-22z" fill="#0b1a4a" />
+              <circle cx="42" cy="58" r="8" fill="#fff" />
+              <circle cx="88" cy="58" r="8" fill="#fff" />
+              <circle cx="43" cy="59" r="4" fill="#0b1a4a" />
+              <circle cx="87" cy="59" r="4" fill="#0b1a4a" />
+              <ellipse cx="65" cy="82" rx="9" ry="6.500" fill="#0b1a4a" />
+            </svg>
+          </button>
+        </div>
+      </section>
+    </footer>
+    <script src="js/water.js"></script>
+    <script src="js/stack.js"></script>
+    <script src="js/raccoon.js"></script>
+  </body>
+</html>
