@@ -8,7 +8,7 @@ My personal portfolio showcasing my projects, experience, and education.
 
 ## Features
 - Interactive water effect on the landing page.
-- Animated visuals for the HealthLink project.
+- Animated tech stack for Applies To Me, my Chrome extension.
 - Responsive design for desktop and mobile.
 - Accessible animations with reduced-motion support.
 
